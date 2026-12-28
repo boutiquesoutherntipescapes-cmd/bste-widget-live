@@ -4,6 +4,6 @@
   "type": "module",
   "engines": { "node": "22.x" },
   "dependencies": {
-    "node-ical": "^0.20.1"
+    "node-ical": "0.20.0"
   }
 }
